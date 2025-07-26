@@ -3,6 +3,7 @@ Im a fullstack intermediate level programmer who is currently studying Computer 
 
 The languages I mainly use:
 - C++
+- Rust
 - Python
 - React
 - TypeScript
