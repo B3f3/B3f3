@@ -10,6 +10,7 @@
 </p>
 
 <p align="center">
+  <a href="https://b3f3.github.io"><img src="https://img.shields.io/badge/Website-b3f3.github.io-7c3aed?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Website"/></a>
   <a href="https://arxiv.org/abs/2606.20436"><img src="https://img.shields.io/badge/arXiv-2606.20436-B31B1B?style=for-the-badge&logo=arxiv&logoColor=white" alt="arXiv paper"/></a>
   <a href="mailto:befeturkmen@gmail.com"><img src="https://img.shields.io/badge/Email-befeturkmen%40gmail.com-1a1b4b?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <!-- TODO: replace YOUR-LINKEDIN-SLUG with the end of your LinkedIn profile URL -->
@@ -24,6 +25,7 @@
 I'm a **systems programmer with a security streak**. I like building things from the metal up — emulators, chess engines, interpreters, hash crackers — and then pointing machine learning at the hard parts.
 
 - **MSc Cybersecurity**, University of Southampton *(2026 – 2027)* · **BEng Computer & Internet Engineering (2:1)**, University of Surrey
+- Intern at **CLI Secure** — working alongside engineers on client security jobs
 - First author of **[Multi-View Decompilation for LLM-Based Malware Classification](https://arxiv.org/abs/2606.20436)** *(with Vyas Raina, SPARK)*
 - Tutoring A-Level Computer Science on the side · guitar when the code compiles
 
