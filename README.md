@@ -24,7 +24,6 @@
 I'm a **systems programmer with a security streak**. I like building things from the metal up — emulators, chess engines, interpreters, hash crackers — and then pointing machine learning at the hard parts.
 
 - **MSc Cybersecurity**, University of Southampton *(2026 – 2027)* · **BEng Computer & Internet Engineering (2:1)**, University of Surrey
-- Intern at **CLI Secure** — working alongside engineers on client security jobs
 - First author of **[Multi-View Decompilation for LLM-Based Malware Classification](https://arxiv.org/abs/2606.20436)** *(with Vyas Raina, SPARK)*
 - Tutoring A-Level Computer Science on the side · guitar when the code compiles
 
